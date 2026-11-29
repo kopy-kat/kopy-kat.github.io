@@ -1,74 +1,34 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="books" />
-
-    <title>books | konrad kopp</title>
-  </head>
-
-  <body>
-    <h3>books</h3>
-    <ul>
-      <li><i>Meditations</i> by Marcus Aurelius</li>
-      <li><i>The Glass Bead Game</i> by Hermann Hesse</li>
-      <li><i>Siddhartha</i> by Hermann Hesse</li>
-      <li><i>Enchiridion</i> by Epictetus</li>
-      <li><i>Crime and Punishment</i> by Fyodor Dostoyevsky</li>
-      <li><i>Fathers and Sons</i> by Ivan Turgenev</li>
-      <li><i>The Master and Margarita</i> by Mikhail Bulgakov</li>
-      <li><i>Measuring the World</i> by Daniel Kehlmann</li>
-      <li><i>Ender's Game</i> by Orson Scott Card</li>
-      <li><i>Lolita</i> by Vladimir Nabokov</li>
-      <li><i>Dead Souls</i> by Nikolai Gogol</li>
-      <li><i>Ready Player One</i> by Ernest Cline</li>
-      <li><i>"Surely you're joking Mr Feynman"</i> by Richard Feynman</li>
-      <li><i>Brave New World</i> by Aldous Huxley</li>
-      <li><i>1984</i> by George Orwell</li>
-      <li><i>Animal Farm</i> by George Orwell</li>
-      <li><i>Down and out in Paris and London</i> by George Orwell</li>
-      <li><i>The Art of War</i> by Sun Tzu</li>
-      <li><i>Thinking Fast and Slow</i> by Daniel Kahneman</li>
-      <li><i>Sapiens</i> by Yuval Noah Harari</li>
-      <li><i>Leviathan</i> by Thomas Hobbes</li>
-      <li><i>The Myth of Sisyphus</i> by Albert Camus</li>
-      <li><i>Thus spoke Zarathustra</i> by Friedrich Nietzsche</li>
-      <li><i>Man's Search for Meaning</i> by Viktor Frankl</li>
-      <li><i>Chess Story</i> by Stefan Zweig</li>
-      <li><i>The Metamorphosis</i> by Franz Kafka</li>
-      <li><i>The Alchemist</i> by Paulo Coelho</li>
-      <li><i>To Kill a Mockingbird</i> by Harper E. Lee</li>
-      <li><i>The Great Gatsby</i> by F. Scott Fitzgerald</li>
-      <li><i>A Farewell to Arms</i> by Ernest Hemingway</li>
-      <li><i>Dracula</i> by Bram Stoker</li>
-      <li><i>The Republic</i> by Plato</li>
-      <li><i>The Stranger</i> by Albert Camus</li>
-      <li><i>The Trial</i> by Franz Kafka</li>
-      <li><i>Terror</i> by Ferdinand von Schirach</li>
-      <li><i>Fictions</i> by Jorge Luis Borges</li>
-      <li><i>Gulliver's Travels</i> by Jonathan Swift</li>
-      <li><i>20,000 Leagues under the Sea</i> by Jules Verne</li>
-      <li><i>Hamlet</i> by William Shakespeare</li>
-      <li><i>Candide</i> by Voltaire</li>
-      <li><i>Essays</i> by Michel de Montaigne</li>
-      <li><i>Lord of the Flies</i> by William Golding</li>
-      <li><i>All Quiet on the Western Front</i> by Erich Maria Remarque</li>
-      <li><i>Walden</i> by Henry David Thoreau</li>
-      <li><i>The Name of the Rose</i> by Umberto Eco</li>
-      <li><i>A Clockwork Orange</i> by Anthony Burgess</li>
-      <li><i>Nathan the Wise</i> by Gotthold Ephraim Lessing</li>
-      <li><i>Perfume: The Story of a Murderer</i> by Patrick Süskind</li>
-      <li><i>The Catcher in the Rye</i> by J. D. Salinger</li>
-      <li><i>One Hundred Years of Solitude</i> by Gabriel García Márquez</li>
-      <li><i>The Baron in the Trees</i> by Italo Calvino</li>
-      <li><i>Love in the Time of Cholera</i> by Gabriel García Márquez</li>
-      <li><i>The World of Yesterday</i> by Stefan Zweig</li>
-      <li><i>The House of the Spirits</i> by Isabel Allende</li>
-      <li><i>The Power Law</i> by Sebastian Mallaby</li>
-      <li><i>The Count of Monte Cristo</i> by Alexandre Dumas</li>
-      <li><i>The Three Musketeers</i> by Alexandre Dumas</li>
-      <li><i>East of Eden</i> by John Steinbeck</li>
-    </ul>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Books | Konrad Kopp</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="books">
+<main>
+<a class="home" href="./">Konrad Kopp</a>
+<h1>Books</h1>
+<p id="note"></p>
+<p class="prose"></p>
+</main>
+<script>
+const books = [{"t": "Meditations", "a": "Marcus Aurelius", "y": 180, "c": 1}, {"t": "The Glass Bead Game", "a": "Hermann Hesse", "y": 1943}, {"t": "Siddhartha", "a": "Hermann Hesse", "y": 1922}, {"t": "Enchiridion", "a": "Epictetus", "y": 125, "c": 1}, {"t": "Crime and Punishment", "a": "Fyodor Dostoyevsky", "y": 1866}, {"t": "Fathers and Sons", "a": "Ivan Turgenev", "y": 1862}, {"t": "The Master and Margarita", "a": "Mikhail Bulgakov", "y": 1967}, {"t": "Measuring the World", "a": "Daniel Kehlmann", "y": 2005}, {"t": "Ender's Game", "a": "Orson Scott Card", "y": 1985}, {"t": "Lolita", "a": "Vladimir Nabokov", "y": 1955}, {"t": "Dead Souls", "a": "Nikolai Gogol", "y": 1842}, {"t": "Ready Player One", "a": "Ernest Cline", "y": 2011}, {"t": "Surely You’re Joking, Mr. Feynman!", "a": "Richard Feynman", "y": 1985}, {"t": "Brave New World", "a": "Aldous Huxley", "y": 1932}, {"t": "1984", "a": "George Orwell", "y": 1949}, {"t": "Animal Farm", "a": "George Orwell", "y": 1945}, {"t": "Down and Out in Paris and London", "a": "George Orwell", "y": 1933}, {"t": "The Art of War", "a": "Sun Tzu", "y": -500, "c": 1}, {"t": "Thinking, Fast and Slow", "a": "Daniel Kahneman", "y": 2011}, {"t": "Sapiens", "a": "Yuval Noah Harari", "y": 2011}, {"t": "Leviathan", "a": "Thomas Hobbes", "y": 1651}, {"t": "The Myth of Sisyphus", "a": "Albert Camus", "y": 1942}, {"t": "Thus Spoke Zarathustra", "a": "Friedrich Nietzsche", "y": 1883}, {"t": "Man's Search for Meaning", "a": "Viktor Frankl", "y": 1946}, {"t": "Chess Story", "a": "Stefan Zweig", "y": 1942}, {"t": "The Metamorphosis", "a": "Franz Kafka", "y": 1915}, {"t": "The Alchemist", "a": "Paulo Coelho", "y": 1988}, {"t": "To Kill a Mockingbird", "a": "Harper Lee", "y": 1960}, {"t": "The Great Gatsby", "a": "F. Scott Fitzgerald", "y": 1925}, {"t": "A Farewell to Arms", "a": "Ernest Hemingway", "y": 1929}, {"t": "Dracula", "a": "Bram Stoker", "y": 1897}, {"t": "The Republic", "a": "Plato", "y": -375, "c": 1}, {"t": "The Stranger", "a": "Albert Camus", "y": 1942}, {"t": "The Trial", "a": "Franz Kafka", "y": 1925}, {"t": "Terror", "a": "Ferdinand von Schirach", "y": 2015}, {"t": "Fictions", "a": "Jorge Luis Borges", "y": 1944}, {"t": "Gulliver's Travels", "a": "Jonathan Swift", "y": 1726}, {"t": "20,000 Leagues Under the Sea", "a": "Jules Verne", "y": 1870}, {"t": "Hamlet", "a": "William Shakespeare", "y": 1600, "c": 1}, {"t": "Candide", "a": "Voltaire", "y": 1759}, {"t": "Essays", "a": "Michel de Montaigne", "y": 1580}, {"t": "Lord of the Flies", "a": "William Golding", "y": 1954}, {"t": "All Quiet on the Western Front", "a": "Erich Maria Remarque", "y": 1929}, {"t": "Walden", "a": "Henry David Thoreau", "y": 1854}, {"t": "The Name of the Rose", "a": "Umberto Eco", "y": 1980}, {"t": "A Clockwork Orange", "a": "Anthony Burgess", "y": 1962}, {"t": "Nathan the Wise", "a": "Gotthold Ephraim Lessing", "y": 1779}, {"t": "Perfume: The Story of a Murderer", "a": "Patrick Süskind", "y": 1985}, {"t": "The Catcher in the Rye", "a": "J. D. Salinger", "y": 1951}, {"t": "One Hundred Years of Solitude", "a": "Gabriel García Márquez", "y": 1967}, {"t": "The Baron in the Trees", "a": "Italo Calvino", "y": 1957}, {"t": "Love in the Time of Cholera", "a": "Gabriel García Márquez", "y": 1985}, {"t": "The World of Yesterday", "a": "Stefan Zweig", "y": 1942}, {"t": "The House of the Spirits", "a": "Isabel Allende", "y": 1982}, {"t": "The Power Law", "a": "Sebastian Mallaby", "y": 2022}, {"t": "The Count of Monte Cristo", "a": "Alexandre Dumas", "y": 1844}, {"t": "The Three Musketeers", "a": "Alexandre Dumas", "y": 1844}, {"t": "East of Eden", "a": "John Steinbeck", "y": 1952}];
+const prose = document.querySelector(".prose"), note = document.getElementById("note");
+const idle = "My library of favourites";
+const year = (b) => (b.c ? "c. " : "") + (b.y < 0 ? -b.y + " BC" : b.y);
+note.textContent = idle;
+const order = [...books];
+for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+for (const b of order) {
+  const s = document.createElement("span"), sup = document.createElement("sup");
+  s.textContent = b.t; s.tabIndex = 0; sup.textContent = year(b);
+  s.onpointerenter = s.onfocus = () => { note.textContent = `${b.t} by ${b.a}`; prose.classList.add("picking"); s.classList.add("on"); };
+  s.onpointerleave = s.onblur = () => { note.textContent = idle; prose.classList.remove("picking"); s.classList.remove("on"); };
+  prose.append(s, sup, " ");
+}
+</script>
+</body>
 </html>
