@@ -11,7 +11,7 @@ time { display:block; color:var(--soft) }
 .home { position:absolute; top:0; right:calc(100% + 3rem); white-space:nowrap; font-weight:500; text-decoration:none }
 
 .rows > *, td { border-bottom:1px solid var(--rule) }
-.rows span, td, .prose span { transition:opacity .2s, color .2s }
+.rows span, td { transition:opacity .2s, color .2s }
 .rows:hover span, .rows:focus-within span { opacity:.3 }
 .rows > :hover span, .rows:focus-within > :focus span { opacity:1 }
 table:hover td { color:#bbb }
@@ -45,6 +45,7 @@ figcaption { margin-top:.75rem; font-size:14px; line-height:1.5; color:var(--sof
 #note { margin:0; min-height:1.7em; color:var(--soft) }
 .prose { margin-top:2rem; font-size:19px; line-height:1.85 }
 .prose sup { white-space:nowrap; margin:0 .9em 0 .15em; color:#999; font-size:10px; line-height:0 }
+.prose span { transition:color .6s ease }
 .prose.picking span { color:#ccc }
 .prose.picking span.on { color:var(--ink) }
 
