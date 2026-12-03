@@ -1,4 +1,4 @@
-:root { --ink:#111; --soft:#777; --rule:#ececec }
+:root { --ink:#111; --soft:#777; --faint:#bbb; --rule:#ececec }
 * { box-sizing:border-box; cursor:default }
 body { margin:0; padding:4rem 1.5rem 6rem; background:#fff; color:var(--ink); font:16px/1.7 Inter,sans-serif; overflow-x:hidden }
 main { position:relative; max-width:34rem; margin:0 auto }
@@ -14,7 +14,7 @@ time { display:block; color:var(--soft) }
 .rows span, td { transition:opacity .2s, color .2s }
 .rows:hover span, .rows:focus-within span { opacity:.3 }
 .rows > :hover span, .rows:focus-within > :focus span { opacity:1 }
-table:hover td { color:#bbb }
+table:hover td { color:var(--faint) }
 table tr:hover td { color:var(--ink) }
 table { width:100%; border-collapse:collapse; margin-top:1.5rem; font-variant-numeric:tabular-nums }
 tr:first-child td { border-top:1px solid var(--rule) }
@@ -46,7 +46,7 @@ figcaption { margin-top:.75rem; font-size:14px; line-height:1.5; color:var(--sof
 .prose { margin-top:2rem; font-size:19px; line-height:1.85 }
 .prose sup { white-space:nowrap; margin:0 .9em 0 .15em; color:#999; font-size:10px; line-height:0 }
 .prose span { transition:color .6s ease }
-.prose.picking span { color:#ccc }
+.prose.picking span { color:var(--faint) }
 .prose.picking span.on { color:var(--ink) }
 
 @media (max-width:56rem) { body { padding-top:2rem } .home { position:static; display:block; margin-bottom:1.5rem } .index { padding-top:4rem } }
